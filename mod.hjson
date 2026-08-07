@@ -9,5 +9,5 @@ author: "SchizoCarnatiom System"
 main: "example.ExampleJavaMod"
 description: "A glance for the colonizing."
 version: 1.0.0.0
-minGameVersion: 158
+minGameVersion: 154.3
 java: true
