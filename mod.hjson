@@ -1,12 +1,11 @@
 #the mod name as displayed in-game
-displayName: "FraozenForest.v0078"
+displayName: "FrozenForest.v0078"
 
 #the internal name of your mod
-name: "example-java-mod"
+name: "frozenforest"
 
 author: "SchizoCarnatiom System"
 
-#the fully qualified main class of the mod
 main: "example.ExampleJavaMod"
 description: "A glance for the colonizing."
 version: 1.0.0.0
