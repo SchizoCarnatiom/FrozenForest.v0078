@@ -6,7 +6,7 @@ name: "frozenforest"
 
 author: "SchizoCarnatiom System"
 
-main: "example.ExampleJavaMod"
+main: "frozenforest_v0078.frozenforest"
 description: "A glance for the colonizing."
 version: 1.0.0.0
 minGameVersion: 158
