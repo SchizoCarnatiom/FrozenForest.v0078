@@ -1,7 +1,7 @@
 package frozenforest_v0078.content;
 
-import minedusty.graphics.*;
 import arc.graphics.Color;
+import mindustry.content.Items;
 import mindustry.type.Item;
 
 public class FFItems {
